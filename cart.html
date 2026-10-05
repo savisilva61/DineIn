@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DineIN - Full Menu</title>
+    <link rel="stylesheet" href="./assets/bootstrap-5.0.2-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <nav class="fixed-navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo-link">
+                <img src="./assets/img/logo.jpg" alt="DineIN Logo" class="nav-logo">
+            </a>
+            <div class="menu-container">
+                <button class="hamburger-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#sideMenu" aria-controls="sideMenu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+   
+    <div class="offcanvas offcanvas-end custom-offcanvas" tabindex="-1" id="sideMenu" aria-labelledby="sideMenuLabel">
+        <div class="offcanvas-header border-bottom border-secondary">
+            <h5 class="offcanvas-title text-white fw-bold tracking-wide" id="sideMenuLabel">DineIN</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="navbar-nav justify-content-end flex-grow-1 pe-3 text-center mt-4">
+                <li class="nav-item mb-4"><a class="nav-link fs-4 text-white hover-red" href="index.html">Home</a></li>
+                <li class="nav-item mb-4"><a class="nav-link fs-4 text-white hover-red" href="menu.html">Menu</a></li>
+                <li class="nav-item mb-4"><a class="nav-link fs-4 text-white hover-red" href="cart.html">Cart</a></li>
+                <li class="nav-item mb-4"><a class="nav-link fs-4 text-white hover-red" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    
+    <div class="container main-wrapper mt-5 pt-4">
+        <h1 class="text-center fw-bolder mb-5 text-white">Your Cart</h1>
+
+        
+        <div class="menu-category mb-5">
+            <h2 class="text-start fw-bold text-danger border-bottom border-danger pb-2 mb-4">Rice Dishes</h2>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                
+                <div class="col">
+                    <div class="card h-100 product-card">
+                        <img src="./assets/img/img (10).jpeg" class="card-img-top menu-img" alt="Chicken Katsu Curry">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-white">Rice with Chicken Katsu Curry</h5>
+                            <p class="text-muted small mb-3 flex-grow-1">Crispy breaded chicken cutlet over rice with savory curry sauce.</p>
+                            <span class="d-block fs-5 fw-bold text-danger mb-3">Rs 1500.00</span>
+                            <button class="btn btn-outline-light w-100 rounded-pill mt-auto">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 product-card">
+                        <img src="./assets/img/img (21).jpeg" class="card-img-top menu-img" alt="Teriyaki Chicken Rice Bowl">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-white">Teriyaki Chicken Rice Bowl</h5>
+                            <p class="text-muted small mb-3 flex-grow-1">Glazed teriyaki chicken with carrots and broccoli over rice.</p>
+                            <span class="d-block fs-5 fw-bold text-danger mb-3">Rs 1750.00</span>
+                            <button class="btn btn-outline-light w-100 rounded-pill mt-auto">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        
+        <div class="menu-category mb-5">
+            <h2 class="text-start fw-bold text-danger border-bottom border-danger pb-2 mb-4">Noodles</h2>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                
+                <div class="col">
+                    <div class="card h-100 product-card">
+                        <img src="./assets/img/img (8).jpeg" class="card-img-top menu-img" alt="Classic Noodle Bowl">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-white">Classic Noodle Bowl</h5>
+                            <p class="text-muted small mb-3 flex-grow-1">A hearty bowl of our signature noodles mixed with dark soy sauce, chashew and chicken.</p>
+                            <span class="d-block fs-5 fw-bold text-danger mb-3">Rs 1000.00</span>
+                            <button class="btn btn-outline-light w-100 rounded-pill mt-auto">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 product-card">
+                        <img src="./assets/img/img (4).jpeg" class="card-img-top menu-img" alt="Chicken Stir Fry Noodles">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-white">Chicken Stir Fry Noodles</h5>
+                            <p class="text-muted small mb-3 flex-grow-1">Classic stir fry with tender chicken strips, vegetables, and sesame seeds.</p>
+                            <span class="d-block fs-5 fw-bold text-danger mb-3">Rs 1200.00</span>
+                            <button class="btn btn-outline-light w-100 rounded-pill mt-auto">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 product-card">
+                        <img src="./assets/img/img (5).jpeg" class="card-img-top menu-img" alt="Spicy Cashew Noodles">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-white">Spicy Cashew Noodles</h5>
+                            <p class="text-muted small mb-3 flex-grow-1">Extra spicy noodles with roasted cashews, chicken, and chili flakes.</p>
+                            <span class="d-block fs-5 fw-bold text-danger mb-3">Rs 1200.00</span>
+                            <button class="btn btn-outline-light w-100 rounded-pill mt-auto">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col">
+                    <div class="card h-100 product-card">
+                        <img src="./assets/img/img (12).jpeg" class="card-img-top menu-img" alt="Sesame Broccoli Noodles">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-white">Sesame Broccoli Noodles[cite: 33]</h5>
+                            <p class="text-muted small mb-3 flex-grow-1">Noodles tossed with fresh broccoli florets, chicken, and a rich sesame glaze.</p>
+                            <span class="d-block fs-5 fw-bold text-danger mb-3">Rs 1100.00</span>
+                            <button class="btn btn-outline-light w-100 rounded-pill mt-auto">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                
+
+                <div class="col">
+                    <div class="card h-100 product-card">
+                        <img src="./assets/img/img (15).jpeg" class="card-img-top menu-img" alt="Signature Chopstick Noodles">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-white">Mutton Stir Noodles</h5>
+                            <p class="text-muted small mb-3 flex-grow-1">A perfect blend of spices, mutton strips, and thick savory noodles.</p>
+                            <span class="d-block fs-5 fw-bold text-danger mb-3">Rs 1500.00</span>
+                            <button class="btn btn-outline-light w-100 rounded-pill mt-auto">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 product-card">
+                        <img src="./assets/img/img (16).jpeg" class="card-img-top menu-img" alt="Lifted Noodles">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-white">Spicy Miso Ramen</h5>
+                            <p class="text-muted small mb-3 flex-grow-1">A rich, slow-simmered soy broth served with 
+                                springy wheat noodles, tender slices of marinated chicken, a soft-boiled egg, bamboo shoots, 
+                                and freshly chopped scallions.</p>
+                            <span class="d-block fs-5 fw-bold text-danger mb-3">Rs 1300.00</span>
+                            <button class="btn btn-outline-light w-100 rounded-pill mt-auto">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                
+
+            </div>
+        </div>
+
+        
+        <div class="menu-category mb-5">
+            <h2 class="text-start fw-bold text-danger border-bottom border-danger pb-2 mb-4">Dumplings</h2>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                
+                <div class="col">
+                    <div class="card h-100 product-card">
+                        <img src="./assets/img/img (2).jpeg" class="card-img-top menu-img" alt="Pan-Fried Dumplings">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-white">Pan-Fried Dumplings(Pork)</h5>
+                            <p class="text-muted small mb-3 flex-grow-1">Crispy bottom pork dumplings served with a dark soy dipping sauce.</p>
+                            <span class="d-block fs-5 fw-bold text-danger mb-3">Rs 1700.00</span>
+                            <button class="btn btn-outline-light w-100 rounded-pill mt-auto">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 product-card">
+                        <img src="./assets/img/img (3).jpeg" class="card-img-top menu-img" alt="Dumpling Platter">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-white">Pan-Fired Dumpling (Chicken)</h5>
+                            <p class="text-muted small mb-3 flex-grow-1">Crispy bottom chicken dumplings served with a dark soy dipping sauce.</p>
+                            <span class="d-block fs-5 fw-bold text-danger mb-3">Rs 1500.00</span>
+                            <button class="btn btn-outline-light w-100 rounded-pill mt-auto">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        
+        <div class="menu-category mb-5">
+            <h2 class="text-start fw-bold text-danger border-bottom border-danger pb-2 mb-4">Side Dishes & Soups</h2>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                
+                <div class="col">
+                    <div class="card h-100 product-card">
+                        <img src="./assets/img/img (6).jpeg" class="card-img-top menu-img" alt="Thick Cut Fries">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-white">French Fries</h5>
+                            <p class="text-muted small mb-3 flex-grow-1">Golden crispy fries served with our signature spicy mayo dip.</p>
+                            <span class="d-block fs-5 fw-bold text-danger mb-3">Rs 1200.00</span>
+                            <button class="btn btn-outline-light w-100 rounded-pill mt-auto">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 product-card">
+                        <img src="./assets/img/img (7).jpeg" class="card-img-top menu-img" alt="Fried Chicken Bowl">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-white">Spicy Fried Chicken Bowl</h5>
+                            <p class="text-muted small mb-3 flex-grow-1">A dark bowl filled with extra crispy, seasoned fried chicken pieces.</p>
+                            <span class="d-block fs-5 fw-bold text-danger mb-3">Rs 1750.00</span>
+                            <button class="btn btn-outline-light w-100 rounded-pill mt-auto">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 product-card">
+                        <img src="./assets/img/img (9).jpeg" class="card-img-top menu-img" alt="Chicken Tenders">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-white">Chicken Tenders</h5>
+                            <p class="text-muted small mb-3 flex-grow-1">Hand-breaded chicken tenders served with a creamy dipping sauce.</p>
+                            <span class="d-block fs-5 fw-bold text-danger mb-3">Rs 1500.00</span>
+                            <button class="btn btn-outline-light w-100 rounded-pill mt-auto">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 product-card">
+                        <img src="./assets/img/img (13).jpeg" class="card-img-top menu-img" alt="Crispy Dipped Shrimp">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-white">Crispy Dipped Shrimp</h5>
+                            <p class="text-muted small mb-3 flex-grow-1">Jumbo fried shrimp, perfect for dipping into our dark soy sauce.</p>
+                            <span class="d-block fs-5 fw-bold text-danger mb-3">Rs 1800.00</span>
+                            <button class="btn btn-outline-light w-100 rounded-pill mt-auto">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+            
+
+                <div class="col">
+                    <div class="card h-100 product-card">
+                        <img src="./assets/img/img (19).jpeg" class="card-img-top menu-img" alt="Tom Yum Shrimp Soup">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-white">Tom Yum Shrimp Soup</h5>
+                            <p class="text-muted small mb-3 flex-grow-1">Spicy and sour broth loaded with large shrimp, mushrooms, and herbs.</p>
+                            <span class="d-block fs-5 fw-bold text-danger mb-3">Rs 1600.00</span>
+                            <button class="btn btn-outline-light w-100 rounded-pill mt-auto">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 product-card">
+                        <img src="./assets/img/img (20).jpeg" class="card-img-top menu-img" alt="Fried Chicken Bucket">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-white">Fried Chicken Bowl</h5>
+                            <p class="text-muted small mb-3 flex-grow-1">A large bowl of crispy fried chicken pieces served with two dipping sauces.</p>
+                            <span class="d-block fs-5 fw-bold text-danger mb-3">Rs 1500.00</span>
+                            <button class="btn btn-outline-light w-100 rounded-pill mt-auto">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+   
+    <script src="./assets/bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
