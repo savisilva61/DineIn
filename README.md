@@ -21,3 +21,5 @@ A responsive multi-page restaurant web application featuring a curated menu and 
 ## How to Run Locally
 1. Clone or download this repository.
 2. Open `index.html` directly in any modern web browser.
+
+*Developed by [Savindi Silva](https://github.com/savisilva61) using HTML5, CSS3, and JavaScript.*
