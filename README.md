@@ -20,6 +20,11 @@ A responsive multi-page restaurant web application featuring a curated menu and 
 - `style.css` & `cart.css` — Custom styling and responsive layout rules
 - `script.js` & `cart.js` — Menu interactions and dynamic cart state logic
 
+
+## Live Preview
+- **Repository:** [github.com/savisilva61/DineIn](https://github.com/savisilva61/DineIn)
+- **Run Locally:** Clone the repository and open `index.html` in any modern web browser (no build tools required).
+
 ## How to Run Locally
 1. Clone or download this repository.
 2. Open `index.html` directly in any modern web browser.
