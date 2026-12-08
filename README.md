@@ -11,3 +11,13 @@ A responsive multi-page restaurant web application featuring a curated menu and 
 - **HTML5** (`index.html`, `cart.html`)
 - **CSS3** (`style.css`, `cart.css`)
 - **JavaScript** (`script.js`, `cart.js`)
+
+## Project Structure
+- `index.html` — Main landing page and restaurant menu display
+- `cart.html` — Interactive shopping cart and order summary page
+- `style.css` & `cart.css` — Custom styling and responsive layout rules
+- `script.js` & `cart.js` — Menu interactions and dynamic cart state logic
+
+## How to Run Locally
+1. Clone or download this repository.
+2. Open `index.html` directly in any modern web browser.
